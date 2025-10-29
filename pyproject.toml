@@ -1,0 +1,15 @@
+[project]
+name = "smart-library"
+version = "0.1.0"
+description = "Smart Library Management System scaffold"
+requires-python = ">=3.10"
+
+[tool.mypy]
+python_version = "3.10"
+pretty = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
