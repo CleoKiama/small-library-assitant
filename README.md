@@ -1,6 +1,6 @@
 # Smart Library Management System
 
-Object-oriented scaffold for a console-based library manager.
+- A console-based library manager.
 
 ## Structure
 
@@ -19,11 +19,3 @@ Object-oriented scaffold for a console-based library manager.
 - Lint: `ruff check .`
 - Type check: `mypy smart_library/src`
 - Run CLI (placeholder): `python -m src.main`
-
-## Features (To Be Implemented)
-
-- Book management (add, list, checkout, return)
-- Member management (register, list)
-- JSON persistence for data
-- Menu-driven CLI interface
-
